@@ -1,4 +1,4 @@
-# Taskbar Helper
+# Ai desktop helper
 
 A customizable desktop companion for Windows. The public source starts without personal settings, saved conversations, or an API key. The interface and Gemini replies support Ukrainian and English.
 <img width="664" height="336" alt="Video-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/f6dafd5f-bf62-4e9b-b3e0-034ab45c50e4" />
