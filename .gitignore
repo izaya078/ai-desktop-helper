@@ -1,0 +1,37 @@
+# User-specific settings, API keys, memory, notes, and history
+user_settings.json
+pet_config.json
+gemini_api_key.txt
+pet_memory.json
+local_brain_memory.json
+pet_state.json
+pet_reminders.json
+pet_knowledge.json
+pet_routines.json
+pet_macros.json
+pet_notes.txt
+chat_history.json
+conversation_history.json
+audio_cache/
+backups/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build and temporary media
+build/
+dist/
+*.spec
+!TaskbarHelper.spec
+*.mp3
+*.wav
+*.tmp
